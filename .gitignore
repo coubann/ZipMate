@@ -1,0 +1,14 @@
+# Local build output
+/app/
+/dist/
+/.tools/
+
+# Python
+__pycache__/
+*.pyc
+
+# Windows / editors
+Thumbs.db
+Desktop.ini
+.vs/
+*.user

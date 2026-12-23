@@ -1,0 +1,4 @@
+﻿ZipMate acceptance: PASSED
+Checks: 23
+Date: 2026-12-23 17:04:55
+Engine: 7-Zip 26.06 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-11-06
